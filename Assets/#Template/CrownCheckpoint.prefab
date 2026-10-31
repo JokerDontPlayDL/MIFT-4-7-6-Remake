@@ -422,7 +422,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7537385095305292901}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a81b95123f6a2745b1897ad94357f8f, type: 3}
+  m_Script: {fileID: 11500000, guid: 4bc18c0e2d0a20d418611854562c7fce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &7769133416443718570
@@ -473,6 +473,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20d4bf421cf72e245ac43b13178d93b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  enabledRevive: 1
   direction: 0
   soundtrackTime: 0
   manualSoundtrackTime: 0
