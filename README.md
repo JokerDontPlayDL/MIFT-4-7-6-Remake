@@ -14,8 +14,8 @@
   <br>如果您没有Github账号：在显示仓库目录的上方有一个“Code”，点击并选择“Download ZIP”，就可以将模板下载到本地
 </p>
 
-### 最近更新 2026/10/16
-1.将爱心存档点(Heartcheckpoint.cs)改为独立脚本，为Checkpoint的子类
+### 最近更新 2026/12/5
+- 重写Autoplay
 
 <p style="font-size:10px">
 <div align="center">
