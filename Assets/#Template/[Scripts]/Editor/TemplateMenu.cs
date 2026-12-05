@@ -1,7 +1,7 @@
 using UnityEditor;
 using UnityEngine;
 
-namespace _Template._Scripts_.Editor
+namespace DnacingLineFanmade.Editor
 {
     public static class TemplateMenu
     {

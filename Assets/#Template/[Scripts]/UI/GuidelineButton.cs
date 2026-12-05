@@ -18,13 +18,6 @@ namespace DancingLineFanmade.Guideline
         private void Start()
         {
             manager = FindObjectOfType<GuidelineManager>();
-            if (manager.autoplay)
-            {
-                available = true;
-                button.SetActive(false);
-                image.gameObject.SetActive(false);
-                background.gameObject.SetActive(false);
-            }
 
             SetGuideline(available);
             if (manager.guidelineTapHolder)
@@ -48,7 +41,7 @@ namespace DancingLineFanmade.Guideline
 
         private void SetGuideline(bool use)
         {
-            manager.UseGuideline = use;
+            manager.useGuideline = use;
             manager.SetUseGuideline();
             image.sprite = use ? on : off;
         }
